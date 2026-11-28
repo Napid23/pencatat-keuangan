@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pencatat Keuangan — Offline-First Personal Finance Tracker</title>
+  <!-- Paste Google Search Console verification meta tag here later -->
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+    li { margin-bottom: 0.5rem; }
+    li strong { color: var(--text); }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; gap: 1.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Personal Finance & Bookkeeping</span>
+      <h1>Pencatat Keuangan</h1>
+      <p class="subtitle">
+        A fast, private, offline-first personal finance application to track daily expenses, accounts, categories, and recurring transactions.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Core Features</h2>
+      <ul>
+        <li><strong>Local-First Storage:</strong> All financial ledgers, accounts, and transaction records are stored directly on your device so the app works seamlessly offline.</li>
+        <li><strong>Multi-Account & Category Management:</strong> Organize cash, bank accounts, and e-wallets with customizable income and expense categories.</li>
+        <li><strong>Google Drive Cloud Backup:</strong> Optionally link your Google Account to back up and restore your local database file directly to your personal Google Drive.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>How Google User Data Is Used</h2>
+      <p style="color: var(--muted);">
+        <strong>Pencatat Keuangan</strong> uses Google Sign-In and the restricted-scope <code>https://www.googleapis.com/auth/drive.file</code> API solely to upload and restore database backup files created by the application inside your own Google Drive. We do not collect, store, or transmit your financial records to any external developer server.
+      </p>
+    </section>
+
+    <footer>
+      <div>© 2026 Nafid Fadli Qulub. All rights reserved.</div>
+      <div class="links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:nafidnofal@gmail.com">Contact Developer</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
